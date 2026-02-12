@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Variáveis CSS Responsivas</title>
+
+<style>
+
+/* ===============================
+   VARIÁVEIS GLOBAIS (Mobile First)
+==================================*/
+:root {
+  --font-title: 22px;
+  --font-subtitle: 18px;
+  --font-text: 14px;
+
+  --spacing-small: 10px;
+  --spacing-medium: 15px;
+  --spacing-large: 20px;
+}
+
+/* ===============================
+   ESTILO BASE
+==================================*/
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: var(--spacing-large);
+  background-color: #f4f6f9;
+}
+
+.container {
+  background: #ffffff;
+  padding: var(--spacing-large);
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+h1 {
+  font-size: var(--font-title);
+  margin-bottom: var(--spacing-medium);
+}
+
+h2 {
+  font-size: var(--font-subtitle);
+  margin-bottom: var(--spacing-small);
+}
+
+p {
+  font-size: var(--font-text);
+  margin-bottom: var(--spacing-medium);
+  line-height: 1.5;
+}
+
+/* ===============================
+   TABLET
+==================================*/
+@media (min-width: 768px) {
+  :root {
+    --font-title: 28px;
+    --font-subtitle: 22px;
+    --font-text: 16px;
+
+    --spacing-small: 12px;
+    --spacing-medium: 20px;
+    --spacing-large: 30px;
+  }
+}
+
+/* ===============================
+   DESKTOP
+==================================*/
+@media (min-width: 1024px) {
+  :root {
+    --font-title: 34px;
+    --font-subtitle: 26px;
+    --font-text: 18px;
+
+    --spacing-small: 15px;
+    --spacing-medium: 25px;
+    --spacing-large: 40px;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Título Principal</h1>
+  <h2>Subtítulo</h2>
+  <p>
+    Este exemplo demonstra o uso de variáveis CSS para controlar
+    tamanhos de fonte e espaçamentos de forma responsiva.
+    Alteramos apenas as variáveis dentro das media queries,
+    mantendo o código limpo e escalável.
+  </p>
+</div>
+
+</body>
+</html>
